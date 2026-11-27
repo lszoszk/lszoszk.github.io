@@ -17,7 +17,7 @@ mcp: https://github.com/lszoszk/mcp-banjul
 giscus_comments: true
 ---
 
-<p class="project-intro">An independent search engine for the African human rights system at the level of the paragraph. It covers the decisions of the African Commission on Human and Peoples' Rights, the judgments, rulings, orders and advisory opinions of the African Court on Human and Peoples' Rights and the decisions of the African Committee of Experts on the Rights and Welfare of the Child (ACERWC), as well as the general comments, guidelines and concluding observations of the Commission and the Committee. The PDF published by each body remains the authoritative source and is linked from every paragraph.</p>
+<p class="project-intro">An independent search engine for the African human rights system at the level of the paragraph. It covers the decisions of the African Commission on Human and Peoples' Rights, the judgments, rulings, orders and advisory opinions of the African Court on Human and Peoples' Rights and the decisions of the African Committee of Experts on the Rights and Welfare of the Child (ACERWC), as well as the general comments of both bodies and the guidelines, concluding observations and resolutions of the Commission. The PDF published by each body remains the authoritative source and is linked from every paragraph.</p>
 
 <div class="project-actions">
   <a class="project-action primary" href="https://lszoszk.github.io/banjul-researcher/">Open Banjul Researcher</a>
@@ -27,7 +27,7 @@ giscus_comments: true
 
 <div class="project-metrics">
   <div><strong>1,107</strong><span>decisions and separate opinions</span></div>
-  <div><strong>74</strong><span>general comments, guidelines and concluding observations</span></div>
+  <div><strong>653</strong><span>general comments, guidelines, concluding observations and resolutions</span></div>
   <div><strong>1988–2026</strong><span>checked monthly for new decisions</span></div>
 </div>
 
