@@ -26,7 +26,7 @@ giscus_comments: true
 </div>
 
 <div class="project-metrics">
-  <div><strong>1,107</strong><span>decisions and separate opinions</span></div>
+  <div><strong>1,106</strong><span>decisions and separate opinions</span></div>
   <div><strong>653</strong><span>general comments, guidelines, concluding observations and resolutions</span></div>
   <div><strong>1988–2026</strong><span>checked monthly for new decisions</span></div>
 </div>
@@ -35,10 +35,10 @@ giscus_comments: true
 
 ## What it does
 
-- Searches 78,722 paragraphs with keywords, phrases and Boolean operators, as in HUDOC, and filters them by body, respondent State, article and finding, theme, kind of document and year. A side drawer shows each paragraph in its context, with a ready citation.
+- Searches 88,983 paragraphs with keywords, phrases and Boolean operators, as in HUDOC, and filters them by body, respondent State, article and finding, theme, kind of document and year. A side drawer shows each paragraph in its context, with a ready citation.
 - Gives the findings of violation of each decision. For the Court they are read from the operative part, while for the Commission and the ACERWC a language model reads the whole decision and ties every finding to a paragraph and a verbatim quotation, which a script checks against the text.
 - Tags every decision with themes from a list of 39 (for instance death penalty, land and natural resources or exhaustion of local remedies), each resting on a quotation from the decision.
-- Shows what each decision cites and the later decisions that cite it (2,303 citing pairs), including the general comments and guidelines, for instance the Robben Island Guidelines or the Luanda Guidelines.
+- Shows what each decision cites and the later decisions that cite it (2,643 citing pairs), including the general comments and guidelines, for instance the Robben Island Guidelines or the Luanda Guidelines.
 - Keeps the documents published only in French in their French text, and all 57 of them can also be read in an unofficial English machine translation, clearly labelled.
 - Check compares the citations and quotations in a pasted text with the decisions.
 
