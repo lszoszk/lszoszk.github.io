@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Banjul Researcher
+title: African Charter Researcher
 description: Paragraph-level search of the decisions of the African Commission, the African Court and the African Committee of Experts on the Rights and Welfare of the Child, with findings of violation, themes, a citation network and a Check of the citations in a draft
-img: assets/img/tools/banjul-researcher.jpg
+img: assets/img/tools/african-charter-researcher.jpg
 importance: 4.5
 kicker: African case law
 status: Public beta
@@ -11,17 +11,17 @@ tags:
   - Citation graph
   - Findings of violation
   - Legal analytics
-app: https://lszoszk.github.io/banjul-researcher/
-github: https://github.com/lszoszk/banjul-researcher
+app: https://lszoszk.github.io/african-charter-researcher/
+github: https://github.com/lszoszk/african-charter-researcher
 mcp: https://github.com/lszoszk/mcp-banjul
 giscus_comments: true
 ---
 
-<p class="project-intro">An independent search engine for the African human rights system at the level of the paragraph. It covers the decisions of the African Commission on Human and Peoples' Rights, the judgments, rulings, orders and advisory opinions of the African Court on Human and Peoples' Rights and the decisions of the African Committee of Experts on the Rights and Welfare of the Child (ACERWC), as well as the general comments of both bodies and the guidelines, concluding observations and resolutions of the Commission. The PDF published by each body remains the authoritative source and is linked from every paragraph.</p>
+<p class="project-intro">An independent search engine for the African human rights system at the level of the paragraph. It covers the decisions of the African Commission on Human and Peoples' Rights, the judgments, rulings, orders and advisory opinions of the African Court on Human and Peoples' Rights and the decisions of the African Committee of Experts on the Rights and Welfare of the Child (ACERWC), as well as the general comments of both bodies and the guidelines, concluding observations and resolutions of the Commission. The PDF published by each body remains the authoritative source and is linked from every paragraph. Until December 2026 the tool was called Banjul Researcher.</p>
 
 <div class="project-actions">
-  <a class="project-action primary" href="https://lszoszk.github.io/banjul-researcher/">Open Banjul Researcher</a>
-  <a class="project-action" href="https://lszoszk.github.io/banjul-researcher/#check">Check citations</a>
+  <a class="project-action primary" href="https://lszoszk.github.io/african-charter-researcher/">Open African Charter Researcher</a>
+  <a class="project-action" href="https://lszoszk.github.io/african-charter-researcher/#check">Check citations</a>
   <a class="project-action" href="https://github.com/lszoszk/mcp-banjul">MCP server</a>
 </div>
 
@@ -31,7 +31,7 @@ giscus_comments: true
   <div><strong>1988–2026</strong><span>checked monthly for new decisions</span></div>
 </div>
 
-{% include figure.html path="assets/img/tools/banjul-researcher.jpg" title="Banjul Researcher: paragraphs of the Court's judgments for the search “free legal assistance” with a violation of Article 7." class="img-fluid rounded z-depth-1 tool-detail-image" %}
+{% include figure.html path="assets/img/tools/african-charter-researcher.jpg" title="African Charter Researcher: paragraphs of the Court's judgments for the search “free legal assistance” with a violation of Article 7." class="img-fluid rounded z-depth-1 tool-detail-image" %}
 
 ## What it does
 
@@ -52,4 +52,4 @@ The decisions and documents of the Commission come from its library on Uwazi (<a
 
 ## Citation
 
-The software is released under the PolyForm Noncommercial License 1.0.0, and the dataset (the segmentation into paragraphs, the findings, the themes and the citation links) under CC BY-NC-SA 4.0, while the decisions themselves remain the work of the three bodies. Banjul Researcher is not affiliated with the African Union or its bodies and is not legal advice.
+The software is released under the PolyForm Noncommercial License 1.0.0, and the dataset (the segmentation into paragraphs, the findings, the themes and the citation links) under CC BY-NC-SA 4.0, while the decisions themselves remain the work of the three bodies. African Charter Researcher is not affiliated with the African Union or its bodies and is not legal advice.
