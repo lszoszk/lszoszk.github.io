@@ -14,6 +14,7 @@ tags:
 app: https://lszoszk.github.io/african-charter-researcher/
 github: https://github.com/lszoszk/african-charter-researcher
 mcp: https://github.com/lszoszk/mcp-banjul
+doi: https://doi.org/10.5281/zenodo.24841548
 giscus_comments: true
 ---
 
@@ -24,6 +25,7 @@ giscus_comments: true
   <a class="project-action" href="https://lszoszk.github.io/african-charter-researcher/#check">Check citations</a>
   <a class="project-action" href="https://github.com/lszoszk/mcp-banjul">MCP server</a>
   <a class="project-action" href="https://huggingface.co/datasets/lszoszk/african-charter-researcher">Dataset (Hugging Face)</a>
+  <a class="project-action" href="https://doi.org/10.5281/zenodo.24841548">Zenodo DOI</a>
 </div>
 
 <div class="project-metrics">
@@ -73,4 +75,4 @@ The decisions and documents of the Commission come from its library on Uwazi (<a
 
 ## Citation
 
-The corpus is also published as a dataset on Hugging Face, in four tables (documents, paragraphs, citations and themes): <a href="https://huggingface.co/datasets/lszoszk/african-charter-researcher">huggingface.co/datasets/lszoszk/african-charter-researcher</a>. The software is released under the PolyForm Noncommercial License 1.0.0, and the dataset (the segmentation into paragraphs, the findings, the themes and the citation links) under CC BY-NC-SA 4.0, while the decisions themselves remain the work of the three bodies. African Charter Researcher is not affiliated with the African Union or its bodies and is not legal advice.
+The corpus is also published as a dataset on Hugging Face, in four tables (documents, paragraphs, citations and themes): <a href="https://huggingface.co/datasets/lszoszk/african-charter-researcher">huggingface.co/datasets/lszoszk/african-charter-researcher</a>. The software is released under the PolyForm Noncommercial License 1.0.0, and the dataset (the segmentation into paragraphs, the findings, the themes and the citation links) under CC BY-NC-SA 4.0, while the decisions themselves remain the work of the three bodies. African Charter Researcher is not affiliated with the African Union or its bodies and is not legal advice. Cite it as: Szoszkiewicz, Ł. (2026). African Charter Researcher [Computer software and dataset]. Zenodo. <a href="https://doi.org/10.5281/zenodo.24841548">https://doi.org/10.5281/zenodo.24841548</a>.
