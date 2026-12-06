@@ -3,6 +3,22 @@
 # lang: EN or PL (the language of the material). status: shown at the top right of the card.
 
 workshops:
+- title: Human–AI Collaboration in Practice
+  kicker: Geneva Human Rights Hub · ITU
+  when: 4 December 2026
+  where: Geneva
+  lang: EN
+  url: https://lszoszk.github.io/workshop-studio/?course=geneva
+  img: assets/img/teaching/geneva2026.jpg
+  description: 'The last day of the training AI for Human Rights Professionals, run with Jennifer Victoria Scurrell (University of Zurich). In Garage Research, participants built a tool that searches the 7,304 paragraphs of the treaty bodies'' General Comments and shows each result word for word, with its document symbol and paragraph number.'
+  tags:
+  - 2 sessions
+  - Garage Research
+  links:
+  - label: Studio (recorded answers)
+    url: https://lszoszk.github.io/workshop-studio/?course=geneva
+  - label: Slides
+    url: https://lszoszk.github.io/workshop-studio/slides/geneva-intro.html
 - title: AI and Human Rights, from the Inside
   kicker: Global Campus of Human Rights
   when: 11–13 November 2026
@@ -17,20 +33,6 @@ workshops:
   links:
   - label: Slides and demos
     url: https://lszoszk.github.io/teaching-materials/global-campus/
-- title: 'Find It. Cite It. Check It: From Paragraphs to Votes'
-  kicker: Knowvember · OHCHR
-  when: 10 November 2026
-  where: Online
-  lang: EN
-  url: https://lszoszk.github.io/talks/knowvember-2026/
-  img: assets/img/teaching/knowvember.jpg
-  description: 'Hands-on searching of UN human rights sources on one question, the words "necessary in a democratic society" in Article 21 ICCPR: General Comment No. 37, the 1952 vote in the drafting records, the Council''s votes on peaceful protests and the recommendations to States.'
-  tags:
-  - UN sources
-  - Citation check
-  links:
-  - label: Slides
-    url: https://lszoszk.github.io/talks/knowvember-2026/
 - title: 'The Emprompted: AI-Human Collaboration for Human Rights Professionals'
   kicker: ITU · FNF Human Rights Hub
   when: December 2025

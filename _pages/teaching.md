@@ -15,7 +15,7 @@ nav_order: 4
   <a class="project-action" href="#university">University courses</a>
 </div>
 
-<p class="teaching-hosts"><span>Hosts and partners</span> Global Campus of Human Rights · International Telecommunication Union · OHCHR · FNF Human Rights Hub · Adam Mickiewicz University</p>
+<p class="teaching-hosts"><span>Hosts and partners</span> Global Campus of Human Rights · Geneva Human Rights Hub · International Telecommunication Union · OHCHR · FNF Human Rights Hub · Adam Mickiewicz University</p>
 
 <h2 class="teaching-section" id="workshops">Workshops for human rights professionals</h2>
 
