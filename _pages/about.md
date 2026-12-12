@@ -92,6 +92,38 @@ Previously, I was a Fulbright Scholar at <a href="https://ntc.columbia.edu/">Col
   </div>
 </section>
 
+<section class="home-tools" aria-labelledby="home-monitor-title">
+  <div class="home-tools-heading">
+    <div>
+      <span class="home-tools-eyebrow">Research monitor</span>
+      <h2 id="home-monitor-title">Law in Lean, mapped</h2>
+    </div>
+    <a class="home-tools-all" href="https://x.com/lszoszk">Updates on X <span aria-hidden="true">↗</span></a>
+  </div>
+
+  <article class="home-tool-primary">
+    <div class="home-tool-primary-copy">
+      <div class="home-tool-title-row">
+        <span class="home-tool-status live">Live</span>
+      </div>
+      <h3 class="home-tool-long-title"><a href="{{ '/tools/lean-law-map/' | relative_url }}">Lean Law Map</a></h3>
+      <p class="home-tool-tagline">A world atlas of the projects that put law into Lean 4, a language in which a computer checks every step of a proof. For each project, the map shows what Lean proves there and which errors it reports.</p>
+      <div class="home-tool-facts" aria-label="Lean Law Map coverage">
+        <span><strong>200+</strong> projects</span>
+        <span><strong>60+</strong> countries</span>
+        <span><strong>2×</strong> updates a day</span>
+      </div>
+      <div class="home-tool-actions">
+        <a class="home-tool-action primary" href="https://lszoszk.github.io/lean-law-map/">Open the map</a>
+        <a class="home-tool-action" href="{{ '/tools/lean-law-map/' | relative_url }}">How it works</a>
+      </div>
+    </div>
+    <a class="home-tool-primary-visual" href="https://lszoszk.github.io/lean-law-map/" aria-label="Open the Lean Law Map">
+      <img src="{{ '/assets/img/tools/lean-law-map.jpg' | relative_url }}" alt="World map of projects that put law into Lean 4">
+    </a>
+  </article>
+</section>
+
 <script>
   // Bottom two tiles: show a random 2 of the 3 candidates on each load
   // (so HRC Voting rotates in). No-JS fallback shows the first two.
