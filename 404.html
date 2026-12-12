@@ -6,3 +6,10 @@ description: "Looks like there has been a mistake. Nothing exists here."
 ---
 
 <p>Please go back to the <a href="{{ site.baseurl }}/">home page</a>.</p>
+
+<!-- One GoatCounter event per visit to a missing address ("404/<path>", with the page that linked to it), so that
+     broken links show up. This page does not redirect, so it cannot loop (see 4559e90); Google Analytics stays off here.
+     count.js does not count on localhost, for bots, or in a browser excluded with #toggle-goatcounter. -->
+<script async src="https://gc.zgo.at/count.js" data-goatcounter="https://lszoszk.goatcounter.com/count"
+        data-goatcounter-settings='{"no_onload":true,"no_events":true}'
+        onload="goatcounter.count({path: '404' + location.pathname, title: 'Page not found', referrer: document.referrer.split('?')[0], event: true})"></script>
