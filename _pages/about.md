@@ -66,7 +66,7 @@ Previously, I was a Fulbright Scholar at <a href="https://ntc.columbia.edu/">Col
         <span class="home-tool-status live">Live</span>
       </div>
       <h3><a href="{{ '/tools/uhri/' | relative_url }}">UHRI+</a></h3>
-      <p>The original UHRI dataset, cleaned — with visualizations and a statistics overlay across 267,000+ UN recommendations.</p>
+      <p>The original UHRI dataset, cleaned — with visualizations and a statistics overlay across 270,000+ UN recommendations.</p>
       <a class="home-tool-text-link" href="https://lszoszk.github.io/UnitedNations_recommendations/">Open UHRI+ <span aria-hidden="true">↗</span></a>
     </article>
 
