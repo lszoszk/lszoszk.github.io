@@ -29,7 +29,7 @@ giscus_comments: true
 </div>
 
 <div class="project-metrics">
-  <div><strong>267k+</strong><span>recommendations</span></div>
+  <div><strong>270k+</strong><span>recommendations</span></div>
   <div><strong>2006–present</strong><span>time coverage</span></div>
   <div><strong>3 mechanisms</strong><span>in one data model</span></div>
 </div>
