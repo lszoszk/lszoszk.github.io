@@ -23,14 +23,14 @@ layout: default
                 {%- assign profile_image_class = "img-fluid z-depth-1 rounded" -%}
               {% endif %}
 
-              {% capture sizes %}(min-width: {{site.max_width}}) {{ site.max_width | minus: 30 | times: 0.3}}px, (min-width: 576px) 30vw, 95vw"{% endcapture %}
-              
+              {% capture sizes %}(min-width: {{site.max_width}}) {{ site.max_width | minus: 30 | times: 0.3}}px, (min-width: 576px) 30vw, 200px"{% endcapture %}
+
               {% include figure.html
                 path = profile_image_path
                 class = profile_image_class
                 sizes = sizes
                 alt = page.profile.image
-                cache_bust = true 
+                cache_bust = true
               %}
             {% endif -%}
             {%- if page.profile.more_info %}
@@ -45,22 +45,36 @@ layout: default
             {{ content }}
           </div>
 
+          <!-- Selected papers -->
+          {% if page.selected_papers -%}
+          <section class="home-section home-selected-papers" aria-labelledby="home-publications-title">
+            <div class="home-section-heading">
+              <h2 id="home-publications-title"><a href="{{ '/publications/' | relative_url }}">Selected publications</a></h2>
+              <a class="home-section-more" href="{{ '/publications/' | relative_url }}">All publications <span aria-hidden="true">→</span></a>
+            </div>
+            {%- include selected_papers.html %}
+          </section>
+          {%- endif %}
+
           <!-- News -->
           {% if page.news and site.announcements.enabled -%}
-            <h2><a href="{{ '/news/' | relative_url }}" style="color: inherit;">news</a></h2>
+          <section class="home-section home-news" aria-labelledby="home-news-title">
+            <div class="home-section-heading">
+              <h2 id="home-news-title"><a href="{{ '/news/' | relative_url }}">News</a></h2>
+              <a class="home-section-more" href="{{ '/news/' | relative_url }}">All news <span aria-hidden="true">→</span></a>
+            </div>
             {%- include news.html limit=true %}
+          </section>
           {%- endif %}
 
           <!-- Latest posts -->
           {% if page.latest_posts -%}
-            <h2><a href="{{ '/blog/' | relative_url }}" style="color: inherit;">latest posts</a></h2>
+          <section class="home-section" aria-labelledby="home-posts-title">
+            <div class="home-section-heading">
+              <h2 id="home-posts-title"><a href="{{ '/blog/' | relative_url }}">Latest posts</a></h2>
+            </div>
             {%- include latest_posts.html %}
-          {%- endif %}
-
-          <!-- Selected papers -->
-          {% if page.selected_papers -%}
-            <h2><a href="{{ '/publications/' | relative_url }}" style="color: inherit;">selected publications</a></h2>
-            {%- include selected_papers.html %}
+          </section>
           {%- endif %}
 
           <!-- Social -->

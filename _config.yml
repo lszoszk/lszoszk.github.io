@@ -136,7 +136,7 @@ related_blog_posts:
 # Follow instructions on https://giscus.app/ to setup for your repo to fill out
 # the information below.
 giscus:
-  repo: lszoszk/lszoszk.github.io"                         # <your-github-user-name>/<your-github-repo-name>
+  repo: lszoszk/lszoszk.github.io                         # <your-github-user-name>/<your-github-repo-name>
   repo_id: R_kgDOLAEeJg                      # leave empty or specify your repo_id (see https://giscus.app/)
   category: Comments             # name of the category under which discussions will be created
   category_id:                   # leave empty or specify your category_id (see https://giscus.app/) 
@@ -178,7 +178,7 @@ collections:
 
 announcements:
   enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
+  scrollable: false # keep homepage news flow natural without nested scrollboxes
   limit: 4 # leave blank to include all the news in the `_news` folder
 
 latest_posts:
@@ -281,8 +281,8 @@ display_categories: ['blockquotes'] # these categories will be displayed on the 
 
 scholar:
 
-  last_name: [Einstein]
-  first_name: [Albert, A.]
+  last_name: [Szoszkiewicz]
+  first_name: [Łukasz, Ł., Lukasz, L.]
 
   style: apa
   locale: en

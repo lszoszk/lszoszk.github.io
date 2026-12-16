@@ -1,7 +1,12 @@
 ---
 layout: page
 title: Neurorights
+kicker: 2024–2028 · National Science Centre
 description: Research on mental privacy, neurorights, and human rights obligations in neurotechnology
+tags:
+  - Neurotechnology
+  - Mental privacy
+  - UN framework
 img: assets/img/neurorights.jpg
 importance: 1
 category: Current research

@@ -1,7 +1,12 @@
 ---
 layout: page
 title: Uncomfortable data
+kicker: 2020–2021 · Global Campus & Right Livelihood
 description: Research on data collection frameworks concerning migrant children deprived of liberty
+tags:
+  - Migrant children
+  - FOI requests (37 states)
+  - Data Maturity Index
 img: assets/img/uncomfortabledata.png
 importance: 3
 category: Selected research

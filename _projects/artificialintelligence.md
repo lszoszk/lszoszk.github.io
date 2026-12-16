@@ -1,7 +1,12 @@
 ---
 layout: page
 title: Data rights in the age of AI
+kicker: 2019–2022 · NCN Preludium
 description: Research on state obligations in data governance under international human rights law
+tags:
+  - Article 15 ICESCR
+  - Data governance
+  - Corpus linguistics
 img: assets/img/robot.jpg
 importance: 1
 category: Selected research
