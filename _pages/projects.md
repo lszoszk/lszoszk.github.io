@@ -1,62 +1,34 @@
 ---
-layout: page
+layout: default
 title: research
 permalink: /research/
-description: Current and completed research on human rights, AI, neurotechnology, and data.
+description: Interactive Research Atlas & Timeline mapping publications, funded projects, and open-source legal tools across six interconnected streams (2016–2026).
 nav: true
 nav_order: 2
-display_categories: ["Current research", "Selected research"]
-horizontal: true
 ---
 
-<!-- pages/projects.md -->
-<p class="projects-lead">My research examines how emerging technologies reshape human rights law and how legal institutions produce, classify, and use data. For open-source applications and datasets developed alongside this work, see <a href="{{ '/tools/' | relative_url }}">tools</a>.</p>
-
-{% include research_map.html %}
-
-<div class="projects">
-{%- if site.enable_project_categories and page.display_categories %}
-  <!-- Display categorized projects -->
-  {%- for category in page.display_categories %}
-  <h2 class="category">{{ category }}</h2>
-  {%- assign categorized_projects = site.projects | where: "category", category -%}
-  {%- assign sorted_projects = categorized_projects | sort: "importance" %}
-  <!-- Generate cards for each project -->
-  {% if page.horizontal -%}
-  <div class="container">
-    <div class="row row-cols-1 g-4">
-    {%- for project in sorted_projects -%}
-      {% include projects_horizontal.html %}
-    {%- endfor %}
+<div class="research-atlas-page">
+  <header class="research-atlas-header">
+    <div>
+      <h1 class="post-title">research</h1>
+      <p class="research-atlas-desc">How AI, neurotechnology, and data reshape human rights law — publications, grants, and open tools (2016–2026).</p>
     </div>
-  </div>
-  {%- else -%}
-  <div class="grid">
-    {%- for project in sorted_projects -%}
-      {% include projects.html %}
-    {%- endfor %}
-  </div>
-  {%- endif -%}
-  {% endfor %}
+    <nav class="research-atlas-nav" aria-label="Related sections">
+      <a href="{{ '/publications/' | relative_url }}">All publications <span aria-hidden="true">→</span></a>
+      <a href="{{ '/tools/' | relative_url }}">All tools <span aria-hidden="true">→</span></a>
+    </nav>
+  </header>
 
-{%- else -%}
-<!-- Display projects without categories -->
-  {%- assign sorted_projects = site.projects | sort: "importance" -%}
-  <!-- Generate cards for each project -->
-  {% if page.horizontal -%}
-  <div class="container">
-    <div class="row row-cols-1 g-4">
-    {%- for project in sorted_projects -%}
-      {% include projects_horizontal.html %}
-    {%- endfor %}
-    </div>
+  {% include research_map.html %}
+
+  <div class="research-grants-strip" aria-label="Funded project pages">
+    <span class="research-grants-label">Funded projects:</span>
+    <a href="{{ '/research/neurorights/' | relative_url }}">Neurorights <span>(NCN, 2024–28)</span></a>
+    <span class="research-grants-sep" aria-hidden="true">·</span>
+    <a href="{{ '/research/goodpractices/' | relative_url }}">Promising practices <span>(2023–24)</span></a>
+    <span class="research-grants-sep" aria-hidden="true">·</span>
+    <a href="{{ '/research/uncomfortabledata/' | relative_url }}">Uncomfortable data <span>(2020–21)</span></a>
+    <span class="research-grants-sep" aria-hidden="true">·</span>
+    <a href="{{ '/research/artificialintelligence/' | relative_url }}">Data rights in AI <span>(NCN, 2019–22)</span></a>
   </div>
-  {%- else -%}
-  <div class="grid">
-    {%- for project in sorted_projects -%}
-      {% include projects.html %}
-    {%- endfor %}
-  </div>
-  {%- endif -%}
-{%- endif -%}
 </div>
