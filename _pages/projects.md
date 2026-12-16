@@ -10,9 +10,9 @@ horizontal: true
 ---
 
 <!-- pages/projects.md -->
-<p class="projects-lead">My research examines how emerging technologies reshape human rights law and how legal institutions produce, classify, and use data.</p>
+<p class="projects-lead">My research examines how emerging technologies reshape human rights law and how legal institutions produce, classify, and use data. For open-source applications and datasets developed alongside this work, see <a href="{{ '/tools/' | relative_url }}">tools</a>.</p>
 
-<p>For the open-source applications and datasets developed alongside this work, see <a href="{{ '/tools/' | relative_url }}">tools</a>.</p>
+{% include research_map.html %}
 
 <div class="projects">
 {%- if site.enable_project_categories and page.display_categories %}
