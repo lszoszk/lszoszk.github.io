@@ -7,10 +7,9 @@ nav: true
 nav_order: 4
 ---
 
-<p class="project-intro">I teach lawyers and human rights professionals to work with AI and data by building small tools on the documents they already use, such as UN reports, General Comments and court judgments. No coding experience is needed, and participants build their first tool during the workshop itself.</p>
+<p class="project-intro">I teach lawyers and human rights professionals to work with AI and data by building small tools on the documents they already use, such as UN reports, General Comments and court judgments.</p>
 
 <div class="project-actions">
-  <a class="project-action primary" href="mailto:l.szoszkiewicz@amu.edu.pl?subject=Workshop%20invitation">Invite me to run a workshop</a>
   <a class="project-action" href="#workshops">Workshops</a>
   <a class="project-action" href="#university">University courses</a>
 </div>
@@ -18,8 +17,6 @@ nav_order: 4
 <p class="teaching-hosts"><span>Hosts and partners</span> Global Campus of Human Rights · Geneva Human Rights Hub · International Telecommunication Union · OHCHR · FNF Human Rights Hub · Adam Mickiewicz University</p>
 
 <h2 class="teaching-section" id="workshops">Workshops for human rights professionals</h2>
-
-<p class="teaching-section-lead">From 90 minutes to two days, on site or online. Participants leave with a tool they built themselves and with a clear idea of where AI fails on legal sources and how to check it.</p>
 
 <div class="tools-grid">
   {% for item in site.data.teaching.workshops %}{% include teaching_card.html %}{% endfor %}
@@ -34,11 +31,6 @@ nav_order: 4
 
 <div class="tools-grid">
   {% for item in site.data.teaching.university %}{% include teaching_card.html %}{% endfor %}
-</div>
-
-<div class="teaching-invite" id="invite">
-  <h2>Invite me</h2>
-  <p>I run workshops for UN staff, national human rights institutions, NGOs, courts and universities, in English or Polish. Write to <a href="mailto:l.szoszkiewicz@amu.edu.pl?subject=Workshop%20invitation">l.szoszkiewicz@amu.edu.pl</a> with the audience and its size, the date, the length (from 90 minutes to two days), on site or online, and the documents your team works with. I can then build the workshop on those documents.</p>
 </div>
 
 <details class="teaching-lessons">
