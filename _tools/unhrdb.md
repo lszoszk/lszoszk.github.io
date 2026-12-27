@@ -1,6 +1,8 @@
 ---
 layout: page
 title: UN Human Rights Database
+seo_title: "UN Human Rights Database | Treaty Body Case Law & General Comments"
+seo_description: "Search UN treaty body General Comments, individual communications and Special Procedures reports by paragraph, with source citations and AI integration."
 description: Paragraph-level search across UN Treaty Body General Comments, jurisprudence, and Special Procedures
 img: assets/img/tools/unhrdb-search.png
 importance: 1
