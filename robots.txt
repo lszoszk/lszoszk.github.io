@@ -10,3 +10,5 @@ Sitemap: {{ site.baseurl | prepend: site.url }}/UnitedNations_recommendations/si
 Sitemap: {{ site.baseurl | prepend: site.url }}/generalcomments/sitemap.xml
 Sitemap: {{ site.baseurl | prepend: site.url }}/ECHR-Dashboard/sitemap.xml
 Sitemap: {{ site.baseurl | prepend: site.url }}/travaux-preparatoires/sitemap.xml
+Sitemap: {{ site.baseurl | prepend: site.url }}/african-charter-researcher/sitemap.xml
+Sitemap: {{ site.baseurl | prepend: site.url }}/lean-law-map/sitemap.xml
