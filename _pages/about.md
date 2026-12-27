@@ -1,6 +1,8 @@
 ---
 layout: about
 title: about
+seo_title: "Łukasz Szoszkiewicz | Human Rights, AI & Legal Research Tools"
+seo_description: "Łukasz Szoszkiewicz, human rights law researcher at Adam Mickiewicz University. Explore research on AI, neurotechnology, mental privacy and legal research tools."
 permalink: /
 subtitle: <a href='https://prawo.amu.edu.pl/en/'>Adam Mickiewicz University</a> | <a href="https://neurorightsfoundation.org/people">The Neurorights Foundation</a> | l.szoszkiewicz@amu.edu.pl
 

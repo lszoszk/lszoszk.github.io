@@ -1,6 +1,8 @@
 ---
 layout: page
 title: Lean Law Map
+seo_title: "Lean Law Map | Formalizing Law in Lean 4"
+seo_description: "Explore a global atlas of projects formalizing legislation and legal reasoning in Lean 4, including verified claims, source repositories and reported errors."
 description: A world atlas of the projects that put law into Lean 4, a language in which a computer checks every step of a proof, with what each project proves and which errors it reports
 img: assets/img/tools/lean-law-map.jpg
 importance: 7

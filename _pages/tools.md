@@ -2,6 +2,8 @@
 layout: page
 permalink: /tools/
 title: tools
+seo_title: "Human Rights Legal Research Tools | Łukasz Szoszkiewicz"
+seo_description: "Explore research tools for UN human rights documents, ECtHR case law, voting records, treaty drafting history and formalization of law in Lean 4."
 description: Open-source applications and research infrastructure for working with human rights law as data.
 nav: true
 nav_order: 3

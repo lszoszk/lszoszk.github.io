@@ -1,6 +1,8 @@
 ---
 layout: page
 title: UHRI+
+seo_title: "UHRI+ | UN Human Rights Recommendations Database"
+seo_description: "Search and compare human rights recommendations from the UPR, UN treaty bodies and Special Procedures by country, topic, year and mechanism."
 description: Search and analytics across recommendations from UN human rights mechanisms
 img: assets/img/tools/uhri-plus.png
 importance: 2

@@ -1,6 +1,8 @@
 ---
 layout: page
 title: UN Travaux Préparatoires
+seo_title: "UN Travaux Préparatoires | UDHR, ICCPR & ICESCR Drafting Records"
+seo_description: "Search original UN treaty drafting records by speech, delegate, article and source page for the UDHR, ICCPR and ICESCR."
 description: The drafting records of the UDHR, ICCPR and ICESCR (1946–66), speech by speech, with speaker, delegation, article and the UN's page pinpoint
 img: assets/img/tools/travaux-social-card.png
 importance: 5

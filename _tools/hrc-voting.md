@@ -1,6 +1,8 @@
 ---
 layout: page
 title: HRC Voting
+seo_title: "HRC Voting | UN Human Rights Council Voting Records"
+seo_description: "Explore UN human rights resolution votes across the Human Rights Council, Commission on Human Rights and General Assembly Third Committee."
 description: Explore the roll-call votes of the UN Commission on Human Rights, Human Rights Council and General Assembly Third Committee
 img: assets/img/tools/hrc-voting.png
 importance: 3
