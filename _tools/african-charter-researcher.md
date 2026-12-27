@@ -1,6 +1,8 @@
 ---
 layout: page
 title: African Charter Researcher
+seo_title: "African Charter Researcher | African Human Rights Case Law"
+seo_description: "Search African Commission, African Court and ACERWC decisions and other documents by paragraph, with findings of violation, citation networks and source links."
 description: Paragraph-level search of the decisions of the African Commission, the African Court and the African Committee of Experts on the Rights and Welfare of the Child, with findings of violation, themes, a citation network and a Check of the citations in a draft
 img: assets/img/tools/african-charter-researcher.jpg
 importance: 4.5
