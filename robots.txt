@@ -7,3 +7,5 @@ Sitemap: https://lszoszk.github.io/UnitedNations_recommendations/sitemap.xml
 Sitemap: https://lszoszk.github.io/generalcomments/sitemap.xml
 Sitemap: https://lszoszk.github.io/ECHR-Dashboard/sitemap.xml
 Sitemap: https://lszoszk.github.io/travaux-preparatoires/sitemap.xml
+Sitemap: https://lszoszk.github.io/african-charter-researcher/sitemap.xml
+Sitemap: https://lszoszk.github.io/lean-law-map/sitemap.xml
