@@ -1,6 +1,8 @@
 ---
 layout: page
 title: HUDOC Researcher
+seo_title: "HUDOC Researcher | ECtHR Case Law & Semantic Search"
+seo_description: "Search European Court of Human Rights judgments by paragraph, explore citation networks, find cases by meaning and check citations against HUDOC."
 description: Paragraph-level search of the case law of the European Court of Human Rights (over 20,000 judgments in English and over 9,000 only in French), with a citation network, Semantic Search and a Check of the citations in a draft
 img: assets/img/tools/hudoc-search-results.png
 importance: 4
