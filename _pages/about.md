@@ -31,6 +31,8 @@ Previously, I was a Fulbright Scholar at <a href="https://ntc.columbia.edu/">Col
     <a class="home-section-more" href="{{ '/tools/' | relative_url }}">All 7 tools <span aria-hidden="true">→</span></a>
   </div>
 
+  {% include search_callout.html %}
+
   <div class="home-tools-grid">
     <article class="home-tool-card">
       <a class="home-tool-card-visual" href="https://lszoszk.github.io/generalcomments/" target="_blank" rel="noopener noreferrer" aria-label="Open UN Human Rights Database">
