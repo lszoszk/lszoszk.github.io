@@ -11,6 +11,8 @@ nav_order: 3
 
 <p class="tools-lead">I build public research tools that make complex human rights sources searchable, citable, and reusable. Each tool keeps the primary source visible and publishes its code or data pipeline.</p>
 
+{% include search_callout.html %}
+
 <div class="tools-grid">
   {% assign sorted_tools = site.tools | sort: "importance" %}
   {% for tool in sorted_tools %}

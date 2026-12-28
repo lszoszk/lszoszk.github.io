@@ -1081,6 +1081,19 @@ html[data-theme='dark'] {
 
 // Tools
 
+.search-callout {
+  margin: 0 0 1.35rem;
+  padding: 0.9rem 1.15rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 12px;
+  background: var(--global-card-bg-color);
+  line-height: 1.5;
+
+  a {
+    font-weight: 600;
+  }
+}
+
 .tools-lead {
   max-width: 46rem;
   margin-bottom: 2rem;
