@@ -1,6 +1,7 @@
 """Smoke test the HTML that GitHub Pages will deploy (stdlib only)."""
 import json
 import sys
+from datetime import datetime
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlparse
@@ -9,6 +10,7 @@ ROOT = Path(sys.argv[1] if len(sys.argv) > 1 else "_site")
 BASE = "https://lszoszk.github.io/"
 SLUGS = ("unhrdb", "hudoc-researcher", "uhri", "hrc-voting",
          "african-charter-researcher", "travaux", "lean-law-map")
+VIDEO_SLUGS = ("hudoc-researcher", "african-charter-researcher", "travaux")
 
 
 class Metadata(HTMLParser):
@@ -18,6 +20,8 @@ class Metadata(HTMLParser):
         self.canonicals = []
         self.title = ""
         self.schema = ""
+        self.json_ld = []
+        self.inside_json_ld = False
         self.inside_title = False
         self.inside_schema = False
 
@@ -27,6 +31,9 @@ class Metadata(HTMLParser):
             self.inside_title = True
         if tag == "script" and attrs.get("id") == "site-seo-schema":
             self.inside_schema = True
+        if tag == "script" and attrs.get("type") == "application/ld+json":
+            self.inside_json_ld = True
+            self.json_ld.append("")
         if tag == "meta":
             key = attrs.get("property") or attrs.get("name")
             if key:
@@ -39,12 +46,15 @@ class Metadata(HTMLParser):
             self.inside_title = False
         if tag == "script":
             self.inside_schema = False
+            self.inside_json_ld = False
 
     def handle_data(self, data):
         if self.inside_title:
             self.title += data
         if self.inside_schema:
             self.schema += data
+        if self.inside_json_ld:
+            self.json_ld[-1] += data
 
 
 titles = set()
@@ -72,4 +82,19 @@ for route in ("", "tools/", *("tools/" + slug + "/" for slug in SLUGS)):
     elif route != "tools/":
         entity = json.loads(parser.schema)["mainEntity"]
         assert entity["@type"] == "WebApplication" and entity["url"].startswith(BASE), route
+    videos = [obj for raw in parser.json_ld for obj in [json.loads(raw)]
+              if isinstance(obj, dict) and obj.get("@type") == "VideoObject"]
+    if route in ("tools/" + slug + "/" for slug in VIDEO_SLUGS):
+        assert len(videos) == 1, (route, "missing or duplicate VideoObject")
+    for video in videos:
+        date = datetime.fromisoformat(video["uploadDate"].replace("Z", "+00:00"))
+        assert date.utcoffset() is not None, (route, "uploadDate needs a timezone")
+        assert "T" in video["uploadDate"], (route, "uploadDate needs a time")
+        assert video["author"]["url"] == BASE, (route, "missing author homepage")
+        for field in ("name", "description", "thumbnailUrl", "contentUrl"):
+            assert video[field].strip(), (route, field)
+        for field in ("thumbnailUrl", "contentUrl"):
+            asset = urlparse(video[field])
+            assert asset.scheme == "https" and asset.netloc == "lszoszk.github.io", (route, field)
+            assert (ROOT / asset.path.lstrip("/")).is_file(), (route, asset.path)
     print("SEO OK:", route or "/")
